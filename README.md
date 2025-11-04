@@ -5,6 +5,10 @@
 
 <img width="800" alt="" src="https://github.com/user-attachments/assets/f02cc41a-6456-44d3-bb22-190cb899515d" />
 
+<a href="https://glama.ai/mcp/servers/@kokushin/exia-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kokushin/exia-mcp/badge" alt="exia-scenario-generator Server MCP server" />
+</a>
+
 ## 機能
 
 - 指定されたお題について「琴葉姉妹解説」形式のシナリオを生成
